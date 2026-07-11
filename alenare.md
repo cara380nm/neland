@@ -101,6 +101,14 @@ If casting a levelled spell targetting an ally that ally may use reaction to mak
 ## Secret Identity [^secret-identity]
 You can forge documents, including official papers and personal letters, as long as you have seen an example of the kind of document or the handwriting you are trying to copy.
 
+I will cover for abilities by:
+  * Lack of Divine Sense - rolling sense motive checks
+  * Lack of Lay on Hands - I'll just cast Cure wounds/Mass Healing Word
+  * Order's Demand - I'll attempt to handwave this as cause fear.
+  * Voice of Authority - Not honestly sure how I can handwave this. Just going to have to do it and let it be noticed.
+
+If these come up and somebody points out the discrepancy well, nevermind, IC folk still probably don't know.
+
 ## Money
 
 |      | 1 GP is   | Coins held   |
@@ -173,7 +181,7 @@ Alenare is a 5'5" pureblood Yuan-Ti with some scale patterning on her arms who a
 
 ### Backstory
 Alenare is a Yuan-Ti pureblood sent to infiltrate small village of Saint Pelo which has been enslaved. She claims to be a displaced resident, and has since fallen in with Belamir of Oakwood (Possum's wood elf monster hunter ranger) as his squire.
-Alenare claims to be a Paladin, but in reality she is an Order Domain Cleric with the Secret Identity background. She has renounced the chaotic evil nature of her tribe, but to start a new life amongst humans she is concealing her race at all costs. Old habits die hard, so she will be habitually lying. For example, she will claim to detect evil as a paladin, but since she is actually a cleric will actually just be making a sense motive check.
+Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Order Domain Cleric with the Secret Identity background. She has renounced the chaotic evil nature of her tribe, but to start a new life amongst humans she is concealing her race at all costs. Old habits die hard, so she will be habitually lying. For example, she will claim to detect evil as a paladin, but since she is actually a cleric will actually just be making a sense motive check.
 
 ## Spells
 
