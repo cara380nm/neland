@@ -1,8 +1,12 @@
 # Character
 
+Inspiration: 1
+
 | Name                             | Background      | Race      | Type     | Size    | Alignment      | Deity                 |
 | -------------------------------- | --------------- | --------- | -------- | ------- | -------------- | --------------------- |
-| Alenare (formerly Snetheri)      | Secret Identity | Yuan Ti   | Humanoid | Medium  | Lawful Good    | Tyr (formerly Sseth)  |
+| Alenare (formerly Snetheri)      | Secret Identity | Yuan Ti   | Humanoid | Medium  | Lawful Good    | Heironeous (formerly Sseth)  |
+
+Heironeous, god of Chivalry, Justice, Honor, War, Daring, and Valor. His holy symbol is a silver lightning bolt, often clutched in a fist.
 
 Alenare
 
@@ -92,7 +96,8 @@ Poison Spray cantrip. Unlimited Animal Friendship targetting sneks. Suggestion o
   * Per short rest at 5th level: 1 use
   * Uses:
     * Turn undead: Undead within 30ft wis save or flee (destroyed if CR <= 1/2)
-    * Harness divine power: Regain spell slot of half proficiency rounded up. One use per long rest.
+    * Destroy undead: undead of CR 1/2 or lower failing saving throw vs turn undead is instantly destroyed.
+    * Harness divine power: Regain spell slot of half proficiency rounded up. Uses up a channel divinity use but can only be used 1 time per long rest at level 2.
     * Order's demand: Every creature of choice within 30ft failing wis save is charmed until end of my next turn (or until damaged). May cause them to drop items.
 
 ### Voice of Authority [^order-domain]
