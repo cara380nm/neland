@@ -21,4 +21,6 @@ Adalina Graciana: Lady Raphaela’s daughter. You’ve met briefly. She’s a ha
 Aunty Mirabelle: One of the three Green Pillars of the Fairy Mafia, the main criminal element within the city. You only know of her through reputation, but some of the stories you’ve heard about her make what happened at Saint Pelo look like a picnic. You know that the Fairy Mafia operate out of the Twilight Village in the southwest part of town, and that travellers who wander carelessly around that area sometimes never wander anywhere else again.
 
 2026-08-01
-Party went to funeral of Raphaella. She died of natural causes suddenly in her sleep. Talbert millar led funeral. Undead attacked from crypt. Adam Miller (elder acolyte Talbot Miller's son) crypt slightly open as if something fell from it. The younger acolyte (Elsbeth) prepared the body (lives in copper shades). Lady Raphaela had a standing contract with dimitrius head of collectors guild in the city and had a place at the white docks where she kept a lot of materials for import/export.
+Party went to funeral of Raphaella. She died of natural causes suddenly in her sleep. Talbert millar led funeral. Undead attacked from crypt. Adam Miller (elder acolyte Talbot Miller's son) crypt slightly open as if something fell from it. The younger acolyte (Elsbeth) prepared the body (lives in copper shades). Lady Raphaela had a standing contract with dimitrius head of collectors guild in the city and had a place at the white docks where she kept a lot of materials for import/export and her apartment in the forecrests.
+
+

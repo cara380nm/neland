@@ -119,12 +119,13 @@ If these come up and somebody points out the discrepancy well, nevermind, IC fol
 |      | 1 GP is   | Coins held   |
 | ---- | --------: | -----------: |
 | PP   | 1/10      | 0            |
-| GP   | 1         | 227          |
+| GP   | 1         | 127          |
 | EP   | 2         | 0            |
 | SP   | 10        | 0            |
 | CP   | 100       | 0            |
 
 ## Equipment
+ - Platinum ring worth 50GP (like Belamir's) for warding bond
  - Masquerade tattoo (attuned). As a bonus action can reshape/colour/move it. Can disguise self once per day (DC13)
  - Clothing:
    - Mace 1d6 [^cleric]
