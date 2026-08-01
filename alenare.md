@@ -1,4 +1,4 @@
-# Character
+
 
 Inspiration: 1
 
@@ -51,7 +51,7 @@ Alenare
 
 ### Languages
  - Common [^yuan-ti]
- - Draconic [^yuan-ti]
+ - Abyssal [^yuan-ti]
 
 ### Armour
  - Light Armour [^cleric]
