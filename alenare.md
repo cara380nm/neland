@@ -1,10 +1,8 @@
-
-
 Inspiration: 1
 
-| Name                             | Background      | Race      | Type     | Size    | Alignment      | Deity                 |
-| -------------------------------- | --------------- | --------- | -------- | ------- | -------------- | --------------------- |
-| Alenare (formerly Snetheri)      | Secret Identity | Yuan Ti   | Humanoid | Medium  | Lawful Good    | Heironeous (formerly Sseth)  |
+| Name                             | Background      | Race      | Type     | Size    | Alignment      | Deity                       |
+| -------------------------------- | --------------- | --------- | -------- | ------- | -------------- | ---------------------       |
+| Alenare (formerly Snetheri)      | Secret Identity | Yuan Ti   | Humanoid | Medium  | Lawful Good    | Heironeous (formerly Sseth) |
 
 Heironeous, god of Chivalry, Justice, Honor, War, Daring, and Valor. His holy symbol is a silver lightning bolt, often clutched in a fist.
 
@@ -76,7 +74,7 @@ Alenare
 
 | Hitpoints   | Lost HP   | Temporary Hitpoints   |
 | ----------- | --------- | --------------------- |
-| 43          | 0         | 0                     |
+| 43          | 7         | 0                     |
 
 ## Abilities
 
@@ -124,7 +122,7 @@ If these come up and somebody points out the discrepancy well, nevermind, IC fol
 | SP   | 10        | 0            |
 | CP   | 100       | 0            |
 
-## Equipment
+## Equipment/Items/Inventory
  - Platinum ring worth 50GP (like Belamir's) for warding bond
  - Masquerade tattoo (attuned). As a bonus action can reshape/colour/move it. Can disguise self once per day (DC13)
  - Clothing:
@@ -154,6 +152,8 @@ If these come up and somebody points out the discrepancy well, nevermind, IC fol
      - Cart
    - Antitoxin vial
    - Holy water vial
+   - Dragons for dummies (reference book taken from Raphaella's things)
+   - 1000gp blue saphire hidden in Raphaella's (going to pass to daughter's)
 
 ## Misc
 
@@ -209,6 +209,7 @@ Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Or
 ### Spellbook
   Memorised cleric spells are cha mod + cleric level
   - Level 1:
+    - Animal friendship (sneks only) [^yuan-ti]
     - Command [^order-domain]
     - Heroism [^order-domain]
     - Healing word [^cleric]
@@ -216,11 +217,10 @@ Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Or
     - Detect Magic [^cleric]
     - Sanctuary [^cleric]
     - Cure Wounds [^cleric]
-    - Animal friendship (sneks only) [^yuan-ti]
   - Level 2:
+    - Suggestion [^yuan-ti]
     - Hold person [^order-domain]
     - Zone of truth [^order-domain]
-    - Suggestion [^yuan-ti]
     - Warding Bond [^cleric]
     - Enhance Ability [^cleric]
   - Level 3:

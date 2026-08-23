@@ -1,3 +1,13 @@
+Party:
+ * Cara: Alenare - Female, non-descript. scale tattod face, dressed in armour, shield on back
+ * Jack: Belamir - male. wood elf, dark hair copper skin, green cloak,black studded armour.
+ * Ellie: The Doctor - 
+ * Dom: Lillian Rose - ginger hair,tattood face.
+ * Kelly: Alistor Hellwalker - dressed like a goth wearing a fedora, has an annoying face.
+ * Mischa: Freya Whelan - human, 20's, dark hair, brown eyes, artificial right arm.
+ * Rob: Skillus McKey - half elf, white shirt, black pants, goatie
+ * Jolly: Johnathon D'Adventure-Mann - 5foot 11, human, brown trench coat, cavalier hat
+
 Factions:
  * Lady Ragacina is person who died whole party knew.
  * Fairy Mafia.
@@ -11,16 +21,39 @@ Factions:
  * Worship of grand dragons is a religion.
  * Twin spirit religion fairly common alternative. Pretty benign. Typically an elder and younger acolyte in each temple representingn life/death respectively.
 
-Start note:
+# Start note:
 To Alenare:
 Shortly before Lady Raphaela died, you overheard her talking with Belamir (Jack’s character) about a job she was trying to set up in Neland-on-Paltera.
-In addition, you also have a burned up note that you’ve been carrying around with you since you left Saint Pelo. You recognise the language as being Yuan-Ti, however it appears to be written in some form of cipher and you haven’t been able to figure it out what it means yet.
-As a foreigner to Neland-on-Paltera, you don’t have a lot of contacts within the city. However, there are a few people you’ve heard of:
-Talbot Miller and Elsbeth Vinwood: The head priests at the Twin Spirit temple in town. Lady Raphaela always said that nobody knew more about history or theology than Talbot, and there wasn’t a kinder soul in the city than Elsbeth. 
-Adalina Graciana: Lady Raphaela’s daughter. You’ve met briefly. She’s a half-elven woman who looks to be in her early 30s, but given how elves age she may be closer to 60. You imagine she’ll probably be distraught about her mother’s death as they were always very close.
-Aunty Mirabelle: One of the three Green Pillars of the Fairy Mafia, the main criminal element within the city. You only know of her through reputation, but some of the stories you’ve heard about her make what happened at Saint Pelo look like a picnic. You know that the Fairy Mafia operate out of the Twilight Village in the southwest part of town, and that travellers who wander carelessly around that area sometimes never wander anywhere else again.
 
-2026-08-01
-Party went to funeral of Raphaella. She died of natural causes suddenly in her sleep. Talbert millar led funeral. Undead attacked from crypt. Adam Miller (elder acolyte Talbot Miller's son) crypt slightly open as if something fell from it. The younger acolyte (Elsbeth) prepared the body (lives in copper shades). Lady Raphaela had a standing contract with dimitrius head of collectors guild in the city and had a place at the white docks where she kept a lot of materials for import/export and her apartment in the forecrests.
+In addition, you also have a burned up note that you’ve been carrying around with you since you left Saint Pelo. You recognise the language as being Yuan-Ti, however it appears to be written in some form of cipher and you haven’t been able to figure it out what it means yet.
+
+As a foreigner to Neland-on-Paltera, you don’t have a lot of contacts within the city. However, there are a few people you’ve heard of:
+    Talbot Miller and Elsbeth Vinwood: The head priests at the Twin Spirit temple in town. Lady Raphaela always said that nobody knew more about history or theology than Talbot, and there wasn’t a kinder soul in the city than Elsbeth. 
+
+    Adalina Graciana: Lady Raphaela’s daughter. You’ve met briefly. She’s a half-elven woman who looks to be in her early 30s, but given how elves age she may be closer to 60. You imagine she’ll probably be distraught about her mother’s death as they were always very close.
+
+    Aunty Mirabelle: One of the three Green Pillars of the Fairy Mafia, the main criminal element within the city. You only know of her through reputation, but some of the stories you’ve heard about her make what happened at Saint Pelo look like a picnic. You know that the Fairy Mafia operate out of the Twilight Village in the southwest part of town, and that travellers who wander carelessly around that area sometimes never wander anywhere else again.
+
+# 2026-08-01
+Party went to funeral of Raphaella. She died of natural causes suddenly in her sleep. Talbert millar led funeral. Undead attacked from crypt. Adam Miller (elder acolyte Talbot Miller's son) crypt slightly open as if something fell from it. The younger acolyte (Elsbeth) prepared the body (lives in copper shades). The coffin is empty. Lady Raphaela had a standing contract with dimitrius head of collectors guild in the city and had a place at the white docks where she kept a lot of materials for import/export and her apartment in the forecrests. Another apartment in the white docks.
+
+# 2026-08-15
+In collectors guild they demanded body (speak with dead) or will. Steel guardians at entrance.  We retreated to inn to forge a will.
+
+Notes on shelf in house. One looks like a note talking about what the gods could do. Another referring to trying something and failing with disasterous results. "If X could do it with warlocks could Y do it with Z". A statue in a secret room lacked a wing.
+
+She had a set of dragon related books.
+
+Misha's character startled by a book about dragons and weather phenomena. Per note we found, Dimitrius seems to have been raising vault cost. He was after the items in there. Raphaela was planning to perform a heist on her own vault as a fallback. We stash teleportation orb by duck pond (pub). After we sleep we leave and recognise a commotion outside, including one of the people who ran from the funeral.
+
+# 2026-08-22
+
+Offering day (when gold offerings given to dragons) is soon. Questioned by the authorities and found out that Raphaela daughter vanished. "Baradad Baharush" (guard who ran from funeral) is the one who was questioning us. Raphaela was under suspicion. We were asked about a Kaya Copperhead who arrived recently (name came up in relation to this case). Dom gave a fake name "Rosemary Gardenbush".
+
+Party head to the white docks. Stairs to her apartment have trap (stepped over). Door at the end.  Phrase seen in a book in Ragcina's hand: "The fort is the next step, bigger than offering day. And all that treasure for me" -- seems uncharacteristic for somebody seemingly interested in history, not money. Book about ropers, cloakers, and mimics. Archon fort is mentioned. Found references to 4 insect statues and "touched by the storm". Somebody "touched by the storm and the earth" could potentially reveal location to archon's fort. Pedestal in locked room has a dragons wing on it with two dragon heads (with evocation spells) looking at it
+
+References to warlock/cleric magic, and elevating regular dragon to celestial status. Are dragons elevated in process similar to warlock pact. "The dragons came first then the storm. The idea of having dragons extorting cash from regular people scares the hell out of me". Living room smells like rotten meat. Three portraits with buttons mechanically connected above and below.
+
+The full text from the chalkboard "while team A are keeping the Talon occupied, Team B enter through the sewer in the East Slums. The tunnels E (Ehrdin) constructed for us should bring you right to the Talon Castle vault. Expect resistance, team A need to operate independently and there’ll only be a narrow window of time. Use the bags of holding and portable holes we acquired from D (Demetrious) to empty the entire vault. Everything must go. Use the tunnels to get it to one of the rendezvous points outside the city. Move fast. Watch for snakes. There are a number of items needed from the Collector’s Guild before we can move onto phase 2, with any luck D will accommodate. If not, team A will have the means to extricate. Shares will be divvied out once team A has retrieved my items from the Collector’s Guild. I’ve laid out the steps, I only hope they catch on. If anything happens to me, meet at the Rolling Boulder in Stormnestle Burrow. Once this goes, it’ll go. Move fast, watch for snakes."
 
 
