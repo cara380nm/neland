@@ -236,15 +236,18 @@ Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Or
 
   - :large_orange_diamond: Animal friendship vs sneks at will [^yuan-ti]
   - :o: :o: :o: :o: Regular spells
+  - Used: 2
 
 #### Level 2
 
   - :o: Suggestion only [^yuan-ti]
   - :o: :o: :o: Regular spells
+  - Used: 2
 
 #### Level 3
 
   - :o: :o: Regular spells
+  - Used:  1
 
 ## Notes
 
