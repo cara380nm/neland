@@ -127,7 +127,7 @@ If these come up and somebody points out the discrepancy well, nevermind, IC fol
  - Masquerade tattoo (attuned). As a bonus action can reshape/colour/move it. Can disguise self once per day (DC13)
  - Clothing:
    - Mace 1d6 [^cleric]
-   - Light crossbow and 20 bolts 1d8 piercing 80/320 [^cleric]
+   - Light crossbow and 19 bolts 1d8 piercing 80/320 [^cleric]
    - Breastplate 14 (max 2 dex, no stealth disadvantage)
    - Backpack:
      - a bedroll
@@ -195,7 +195,7 @@ Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Or
 
 | Feature                | Value            | Mods    |
 | ---------------------- | ---------------- | ------- |
-| Spellcasting ability   | Cha              |         |
+| Spellcasting ability   | Wis              |         |
 | Spell save DC          | 8+prof+cha mod   |         |
 | Spell attack bonus     | prof+cha mod     |         |
 
@@ -236,13 +236,13 @@ Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Or
 
   - :large_orange_diamond: Animal friendship vs sneks at will [^yuan-ti]
   - :o: :o: :o: :o: Regular spells
-  - Used: 2
+  - Used: 3
 
 #### Level 2
 
   - :o: Suggestion only [^yuan-ti]
   - :o: :o: :o: Regular spells
-  - Used: 2
+  - Used: 3
 
 #### Level 3
 

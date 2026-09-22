@@ -64,5 +64,10 @@ Intercepted by "Muse" who tried to disguise herself as Lady Raphaella, and "Art"
 
 Boromir isn't a dragon fan, and is mostly interested in her lost friend. Freya simply wants to know why she was being tracked by R, and what she knows about Fs family. Skills is after money. Hellwalker completely untrustworthy, claims to simply be avoiding hell.
 
+Lillian snapped Art's horns off. I believe the claim that "he fell"... There is a low gravelly growl...
+
+# 2026-09-19
+
+The growl was Muse's spirit summon. Held Muse, killed it, then 3 snakes (brood guards) popped up. Then hooded figure (caer copperhead?) and 3 others from the funeral.
 
 
