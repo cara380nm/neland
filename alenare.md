@@ -10,7 +10,7 @@ Alenare
 
 | Class       | Subclass                     | Level   | HD    |
 | ----------- | ------------------           | ------: | ----- |
-| Cleric      | Order domain [^order-domain] | 5       | 1d6   |
+| Cleric      | Order domain [^order-domain] | 6       | 1d6   |
 
 ## Stats
 | Stat  | Value    | Mod       | Save       | Mods                                    |
@@ -74,7 +74,7 @@ Alenare
 
 | Hitpoints   | Lost HP   | Temporary Hitpoints   |
 | ----------- | --------- | --------------------- |
-| 43          | 7         | 0                     |
+| 51          | 0         | 0                     |
 
 ## Abilities
 
@@ -91,7 +91,7 @@ Advantage to poison saves and resistance to poison damage
 Poison Spray cantrip. Unlimited Animal Friendship targetting sneks. Suggestion once per long rest (and can cast with slots)
 
 ### Channel Divinity [^cleric]
-  * Per short rest at 5th level: 1 use
+  * Per short rest at 6th level: 2 use
   * Uses:
     * Turn undead: Undead within 30ft wis save or flee (destroyed if CR <= 1/2)
     * Destroy undead: undead of CR 1/2 or lower failing saving throw vs turn undead is instantly destroyed.
@@ -100,6 +100,11 @@ Poison Spray cantrip. Unlimited Animal Friendship targetting sneks. Suggestion o
 
 ### Voice of Authority [^order-domain]
 If casting a levelled spell targetting an ally that ally may use reaction to make one weapon attack against a creature I choose. 
+
+## Embodiment of the Law
+Any 1 action levelled Enchantment spell can be cast as a bonus action. Wis bonus times per long rest.
+
+Used: 0
 
 ## Secret Identity [^secret-identity]
 You can forge documents, including official papers and personal letters, as long as you have seen an example of the kind of document or the handwriting you are trying to copy.
@@ -229,6 +234,7 @@ Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Or
     - Dispel Magic [^cleric]
     - Revivify [^cleric]
     - Protection From Energy [^cleric]
+    - Speak with Dead [^cleric]
 
 ### Slots
 
@@ -236,18 +242,18 @@ Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Or
 
   - :large_orange_diamond: Animal friendship vs sneks at will [^yuan-ti]
   - :o: :o: :o: :o: Regular spells
-  - Used: 3
+  - Used: 0
 
 #### Level 2
 
   - :o: Suggestion only [^yuan-ti]
   - :o: :o: :o: Regular spells
-  - Used: 3
+  - Used: 0
 
 #### Level 3
 
-  - :o: :o: Regular spells
-  - Used:  1
+  - :o: :o: :o: Regular spells
+  - Used:  0
 
 ## Notes
 
