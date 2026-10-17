@@ -98,13 +98,15 @@ Poison Spray cantrip. Unlimited Animal Friendship targetting sneks. Suggestion o
     * Harness divine power: Regain spell slot of half proficiency rounded up. Uses up a channel divinity use but can only be used 1 time per long rest at level 2.
     * Order's demand: Every creature of choice within 30ft failing wis save is charmed until end of my next turn (or until damaged). May cause them to drop items.
 
+Used: 1
+
 ### Voice of Authority [^order-domain]
 If casting a levelled spell targetting an ally that ally may use reaction to make one weapon attack against a creature I choose. 
 
 ## Embodiment of the Law
 Any 1 action levelled Enchantment spell can be cast as a bonus action. Wis bonus times per long rest.
 
-Used: 0
+Used: 1
 
 ## Secret Identity [^secret-identity]
 You can forge documents, including official papers and personal letters, as long as you have seen an example of the kind of document or the handwriting you are trying to copy.
@@ -201,8 +203,8 @@ Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Or
 | Feature                | Value            | Mods    |
 | ---------------------- | ---------------- | ------- |
 | Spellcasting ability   | Wis              |         |
-| Spell save DC          | 8+prof+cha mod   |         |
-| Spell attack bonus     | prof+cha mod     |         |
+| Spell save DC          | 8+prof+wis mod   |         |
+| Spell attack bonus     | prof+wis mod     |         |
 
 ### Cantrips
   - Poison Spray [^yuan-ti]
