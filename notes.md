@@ -75,3 +75,21 @@ The growl was Muse's spirit summon. Held Muse, killed it, then 3 snakes (brood g
 We shove Muse and Art down a "super fun happy slide" in the fakery. Party decides to interrogate embalmer (Elsbeth).
 
 She has 10 ft tall zombies working for her. She claims that body was around 800 years old (she should be 450). She takes us through to the chapel. Two pages are missing... The undead suddenly attack. A human named "Logan ghosthand" and orc had brought them in. The names on the bodies were Smith and Toby...
+
+# 2026-10-24
+
+Get to Raphaela's house after trekking through city. Behind a hidden bookcase door is a room with a bed covered in a glass dome with 3 envelopes. One addressed to Belamir (sealed), one (empty) addressed to Adalina (daughter) and one addressed to Chad (unopened).
+
+Belamir's says "if worst happened to me, you are the one in Team A I trust implicitly, I'm sure you noticed the big job is to go for the offering from the Talon. They money is tracked with a spell on coins. An Archon fort holds secrets of the grand dragons having a warlock pact with a celestial for powers which allowed them to dominate the world. 4 keys needed are crystal butterly, emerald scoprion, amythyst wasp, ruby dragonfly. They open vault under drogans rest. She thinks John can direct us (3 kobolds). This should be a back door into the vault and will require an amount of marked money to get there. She hopes to be well enough to direct us the rest of the way but suspects that Yuan Ti and Talon sniffing around will end here. She wishes her corpse to be handed to Lillian Rose for "the next stage of what she needs it for"... Also, Freya may need contacting. She is imperitive to this stage of the plan and is the only one who could use the totems to open the door."
+
+Chad is Freya's father. Letter: "Dear Chadamir (!) Thank you for help with operation. Wouldn't have been poss without your underword contacts. Worst happened to me, etc. The plan will be triggered with my death. Hopefully you got your team together, make sure to include: Logan Ghosthand (experience with undead and magic), someone to watch for traps (skillus or orlas silverthread), corrin greenbottle (healer), labush craghammer, sorreyel rottonale (magical support) maranka dankill and rattamere trollbleeder (of monster hunter guild), finally my daughter Adalina Graciana (who has her own instructions regarding my funeral). My daughter will come and join you at the Knave and Flag inn (as will Team B). Speak to Erddin. Follow my instructions or what Adalina tells you to do. After accessing vault hold position until Team B accomplished their tasks and obtained items. Failing that get the gold and move to camp outside the city. I'm trying to contact both your daughters to use their abilities with Team B. Please make sure that the bed has been destroyed once you burn this building down. "
+
+The bed casts Gentle repose. We manage to destroy it.
+
+We headed to duck pond inn. Logan ghosthand removed from monster guild due to unorthodox experiments with undead. John receieves an Elspeth message saying that there was a record of Raphaela's death 2000 years ago in the exact same hand.
+
+We move on to other inns. Beggar's flask barkeep sent Lillian out. "Ever since Beatrice left you know what barkeep is like".
+
+We can't find any trace of Team B members.
+
+Knave and Flag is by docks, quiet. Guy runs, thinking we are with Talon.

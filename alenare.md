@@ -1,4 +1,4 @@
-Inspiration: 1
+I nspiration: 1
 
 | Name                             | Background      | Race      | Type     | Size    | Alignment      | Deity                       |
 | -------------------------------- | --------------- | --------- | -------- | ------- | -------------- | ---------------------       |
@@ -21,6 +21,7 @@ Alenare
 | Dex   | 14       | +2        |            | Advantage to saves vs spells [^yuan-ti] |
 | Str   | 12       | +1        |            | Advantage to saves vs spells [^yuan-ti] |
 | Int   | 9        | -1        |            | Advantage to saves vs spells [^yuan-ti] |
+
 
 ## Skills
 
@@ -98,7 +99,7 @@ Poison Spray cantrip. Unlimited Animal Friendship targetting sneks. Suggestion o
     * Harness divine power: Regain spell slot of half proficiency rounded up. Uses up a channel divinity use but can only be used 1 time per long rest at level 2.
     * Order's demand: Every creature of choice within 30ft failing wis save is charmed until end of my next turn (or until damaged). May cause them to drop items.
 
-Used: 1
+Used: 0
 
 ### Voice of Authority [^order-domain]
 If casting a levelled spell targetting an ally that ally may use reaction to make one weapon attack against a creature I choose. 
@@ -106,7 +107,7 @@ If casting a levelled spell targetting an ally that ally may use reaction to mak
 ## Embodiment of the Law
 Any 1 action levelled Enchantment spell can be cast as a bonus action. Wis bonus times per long rest.
 
-Used: 1
+Used: 0
 
 ## Secret Identity [^secret-identity]
 You can forge documents, including official papers and personal letters, as long as you have seen an example of the kind of document or the handwriting you are trying to copy.
@@ -124,8 +125,8 @@ If these come up and somebody points out the discrepancy well, nevermind, IC fol
 |      | 1 GP is   | Coins held   |
 | ---- | --------: | -----------: |
 | PP   | 1/10      | 0            |
-| GP   | 1         | 127          |
-| EP   | 2         | 0            |
+| GP   | 1         | 115          |
+| EP   | 2         | 9            |
 | SP   | 10        | 0            |
 | CP   | 100       | 0            |
 
@@ -250,12 +251,12 @@ Alenare claims to be a Paladin (Oath of Redemption), but in reality she is an Or
 
   - :o: Suggestion only [^yuan-ti]
   - :o: :o: :o: Regular spells
-  - Used: 0
+  - Used: 1
 
 #### Level 3
 
   - :o: :o: :o: Regular spells
-  - Used:  0
+  - Used: 0
 
 ## Notes
 
